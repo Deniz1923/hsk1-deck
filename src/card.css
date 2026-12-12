@@ -1,0 +1,25 @@
+.card {
+  font: 20px/1.5 "Noto Sans CJK SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  text-align: center; color: #1f2937; background: #fbfaf7; padding: 20px;
+}
+hr { border: 0; border-top: 1px solid #d8d2c4; margin: 20px auto; width: 80%; }
+.word { font-size: 76px; line-height: 1.2; }
+.syllable { font-size: 60px; }
+.pinyin { font-size: 28px; color: #2b6f9e; }
+.meaning { font-size: 27px; font-weight: 600; }
+.prompt, .hint, .en { color: #5f6672; }
+.prompt { font-size: 16px; margin-bottom: 12px; }
+.box, .rule {
+  max-width: 32em; margin: 18px auto; padding: 14px 16px; border-radius: 8px; background: #f1eee5;
+}
+.rule { text-align: left; background: #e9f1f5; }
+.zh { font-size: 28px; }
+.py { color: #2b6f9e; }
+.zh b { color: #a3402a; }
+.nightMode.card, .nightMode .card { color: #e8e6e1; background: #1e1e1e; }
+.nightMode .pinyin, .nightMode .py { color: #7cc4ff; }
+.nightMode .zh b { color: #ff9b7f; }
+.nightMode .prompt, .nightMode .hint, .nightMode .en { color: #b8b2a7; }
+.nightMode .box { background: #2b2b2b; }
+.nightMode .rule { background: #1f3038; }
+.study-text { white-space: pre-line; }

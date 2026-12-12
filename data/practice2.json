@@ -1,0 +1,649 @@
+[
+  {
+    "title": "HSK 2 · Listening 1 · Choose the picture for the sentence",
+    "pictures": true,
+    "items": [
+      {
+        "id": "exam-practice-1",
+        "text": "我 每 天 坐 地铁 去 上班。",
+        "choices": [
+          "🚇",
+          "🚲",
+          "✈️"
+        ],
+        "answer": "A",
+        "topic": "transport",
+        "why": "坐地铁 means taking the subway."
+      },
+      {
+        "id": "exam-practice-2",
+        "text": "妹妹 在 外面 踢 足球。",
+        "choices": [
+          "🏀",
+          "⚽",
+          "🏊"
+        ],
+        "answer": "B",
+        "topic": "leisure",
+        "why": "踢足球 means playing football."
+      },
+      {
+        "id": "exam-practice-3",
+        "text": "今天 是 我 的 生日。",
+        "choices": [
+          "🌧️",
+          "🏥",
+          "🎂"
+        ],
+        "answer": "C",
+        "topic": "events",
+        "why": "生日 means birthday."
+      },
+      {
+        "id": "exam-practice-4",
+        "text": "我 的 头 很 疼，想 去 药店 买 药。",
+        "choices": [
+          "💊",
+          "📚",
+          "🍜"
+        ],
+        "answer": "A",
+        "topic": "health",
+        "why": "The speaker has a headache and wants to buy 药, medicine."
+      },
+      {
+        "id": "exam-practice-5",
+        "text": "小 狗 在 床 上 睡觉。",
+        "choices": [
+          "🐟",
+          "🐦",
+          "🐕"
+        ],
+        "answer": "C",
+        "topic": "objects",
+        "why": "狗 is a dog. 鱼 is a fish and 鸟 is a bird."
+      }
+    ]
+  },
+  {
+    "title": "HSK 2 · Listening 2 · Match the dialogue to a picture",
+    "pictures": true,
+    "choices": [
+      "☕",
+      "⌚",
+      "🏊",
+      "🚕",
+      "🎒"
+    ],
+    "items": [
+      {
+        "id": "exam-practice-6",
+        "text": "你 喜欢 什么 运动？ / 我 最 喜欢 游泳。",
+        "answer": "C",
+        "topic": "leisure",
+        "why": "游泳 means swimming."
+      },
+      {
+        "id": "exam-practice-7",
+        "text": "你 想 喝 什么？ / 给 我 一 杯 咖啡 吧。",
+        "answer": "A",
+        "topic": "food-preferences",
+        "why": "一杯咖啡 is a cup of coffee."
+      },
+      {
+        "id": "exam-practice-8",
+        "text": "我们 怎么 去 机场？ / 太 远 了，打车 去 吧。",
+        "answer": "D",
+        "topic": "transport",
+        "why": "打车 means taking a taxi."
+      },
+      {
+        "id": "exam-practice-9",
+        "text": "这 是 谁 的 书包？ / 是 我 儿子 的。",
+        "answer": "E",
+        "topic": "objects",
+        "why": "书包 is a school bag."
+      },
+      {
+        "id": "exam-practice-10",
+        "text": "你 的 手表 真 漂亮！ / 这 是 我 丈夫 送 我 的。",
+        "answer": "B",
+        "topic": "personal",
+        "why": "手表 is a wristwatch, a gift from the speaker's husband."
+      }
+    ]
+  },
+  {
+    "title": "HSK 2 · Listening 2 · Match the dialogue to a picture",
+    "pictures": true,
+    "choices": [
+      "🍜",
+      "🏥",
+      "🌧️",
+      "🏀",
+      "📖"
+    ],
+    "items": [
+      {
+        "id": "exam-practice-11",
+        "text": "明天 天气 怎么样？ / 明天 是 阴 天，可能 会 下雨。",
+        "answer": "C",
+        "topic": "weather",
+        "why": "阴天 is a cloudy day, and 下雨 means it may rain."
+      },
+      {
+        "id": "exam-practice-12",
+        "text": "你 在 看 什么？ / 一 本 中文 书，很 有意思。",
+        "answer": "E",
+        "topic": "leisure",
+        "why": "一本中文书 is a Chinese book."
+      },
+      {
+        "id": "exam-practice-13",
+        "text": "下午 我们 去 打 篮球，好 吗？ / 好 啊，几 点 去？",
+        "answer": "D",
+        "topic": "leisure",
+        "why": "打篮球 means playing basketball."
+      },
+      {
+        "id": "exam-practice-14",
+        "text": "你 晚饭 想 吃 什么？ / 我 想 吃 面条儿。",
+        "answer": "A",
+        "topic": "traditional-food",
+        "why": "面条儿 means noodles."
+      },
+      {
+        "id": "exam-practice-15",
+        "text": "你 爷爷 身体 怎么样？ / 他 生病 了，现在 在 医院。",
+        "answer": "B",
+        "topic": "health",
+        "why": "The grandfather is ill and in hospital, 在医院."
+      }
+    ]
+  },
+  {
+    "title": "HSK 2 · Listening 3 · Listen and answer the question",
+    "items": [
+      {
+        "id": "exam-practice-16",
+        "text": "你 怎么 还 没 来？ / 对不起，路上 车 太 多 了，我 一会儿 就 到。 / 女 的 为什么 还 没 到？",
+        "choices": [
+          "路上 车 多",
+          "她 生病 了",
+          "她 忘 了"
+        ],
+        "answer": "A",
+        "topic": "transport",
+        "why": "路上车太多 means there is a lot of traffic on the way."
+      },
+      {
+        "id": "exam-practice-17",
+        "text": "你 每 天 几 点 起床？ / 我 六 点 起床，起床 后 去 跑步。 / 女 的 起床 后 做 什么？",
+        "choices": [
+          "游泳",
+          "跑步",
+          "上网"
+        ],
+        "answer": "B",
+        "topic": "health",
+        "why": "起床后去跑步 means she goes running after getting up."
+      },
+      {
+        "id": "exam-practice-18",
+        "text": "这 件 衣服 多少 钱？ / 两 百 块，你 可以 穿 一下。 / 这 件 衣服 多少 钱？",
+        "choices": [
+          "二 十 块",
+          "两 百 块",
+          "两 千 块"
+        ],
+        "answer": "B",
+        "topic": "shopping",
+        "why": "两百块 is two hundred yuan."
+      },
+      {
+        "id": "exam-practice-19",
+        "text": "你 是 从 什么 时候 开始 学 汉语 的？ / 从 去年 九 月 开始 的。 / 女 的 什么 时候 开始 学 汉语？",
+        "choices": [
+          "去年 九 月",
+          "今年 九 月",
+          "去年 六 月"
+        ],
+        "answer": "A",
+        "topic": "study",
+        "why": "去年九月 is September of last year."
+      },
+      {
+        "id": "exam-practice-20",
+        "text": "洗手间 在 哪儿？ / 你 往 前 走，在 左边。 / 洗手间 在 哪儿？",
+        "choices": [
+          "右边",
+          "左边",
+          "后面"
+        ],
+        "answer": "B",
+        "topic": "surroundings",
+        "why": "左边 means on the left."
+      }
+    ]
+  },
+  {
+    "title": "HSK 2 · Listening 3 · Listen and answer the question",
+    "items": [
+      {
+        "id": "exam-practice-21",
+        "text": "你 下 个 星期 去 旅游 吗？ / 不 去 了，我 要 准备 考试。 / 女 的 下 个 星期 要 做 什么？",
+        "choices": [
+          "去 旅游",
+          "准备 考试",
+          "回 家"
+        ],
+        "answer": "B",
+        "topic": "study",
+        "why": "准备考试 means preparing for an exam."
+      },
+      {
+        "id": "exam-practice-22",
+        "text": "你 的 房间 在 几 楼？ / 在 五 楼，五 零 八。 / 女 的 房间 是 多少 号？",
+        "choices": [
+          "五 零 八",
+          "五 八 零",
+          "八 零 五"
+        ],
+        "answer": "A",
+        "topic": "surroundings",
+        "why": "The room is on the fifth floor, number 508."
+      },
+      {
+        "id": "exam-practice-23",
+        "text": "你 认识 那个 穿 红色 衣服 的 女孩儿 吗？ / 认识，她 是 我 同学 的 妹妹。 / 穿 红色 衣服 的 女孩儿 是 谁？",
+        "choices": [
+          "老师 的 女儿",
+          "同学 的 妹妹",
+          "哥哥 的 朋友"
+        ],
+        "answer": "B",
+        "topic": "personal",
+        "why": "同学的妹妹 is a classmate's younger sister."
+      },
+      {
+        "id": "exam-practice-24",
+        "text": "今天 太 热 了，我们 别 出去 了。 / 好，我们 在 家 看 电影 吧。 / 他们 要 做 什么？",
+        "choices": [
+          "去 电影院",
+          "出去 玩",
+          "在 家 看 电影"
+        ],
+        "answer": "C",
+        "topic": "weather",
+        "why": "It is too hot, so they will watch a film at home."
+      },
+      {
+        "id": "exam-practice-25",
+        "text": "你 会 做饭 吗？ / 会 一点儿，我 小时候 跟 奶奶 学 的。 / 女 的 跟 谁 学 做饭？",
+        "choices": [
+          "奶奶",
+          "妈妈",
+          "爷爷"
+        ],
+        "answer": "A",
+        "topic": "traditional-food",
+        "why": "跟奶奶学的 means she learned from her grandmother."
+      }
+    ]
+  },
+  {
+    "title": "HSK 2 · Reading 1 · Match the sentence to a picture",
+    "pictures": true,
+    "choices": [
+      "📱",
+      "🐦",
+      "🎁",
+      "🏊",
+      "🚌"
+    ],
+    "items": [
+      {
+        "id": "exam-practice-26",
+        "text": "我 每 天 坐 公交车 去 学校。",
+        "answer": "E",
+        "topic": "transport",
+        "why": "公交车 is a bus."
+      },
+      {
+        "id": "exam-practice-27",
+        "text": "这 是 朋友 送 我 的 东西，我 很 喜欢。",
+        "answer": "C",
+        "topic": "social",
+        "why": "送我的东西 is something given as a present."
+      },
+      {
+        "id": "exam-practice-28",
+        "text": "外面 有 两 只 鸟。",
+        "answer": "B",
+        "topic": "surroundings",
+        "why": "鸟 means bird."
+      },
+      {
+        "id": "exam-practice-29",
+        "text": "我 在 网上 买 了 一 个 新 手机。",
+        "answer": "A",
+        "topic": "shopping",
+        "why": "手机 is a mobile phone."
+      },
+      {
+        "id": "exam-practice-30",
+        "text": "他 每 个 星期 去 游泳 两 次。",
+        "answer": "D",
+        "topic": "leisure",
+        "why": "游泳 means swimming."
+      }
+    ]
+  },
+  {
+    "title": "HSK 2 · Reading 2 · Choose the word for the blank",
+    "choices": [
+      "让",
+      "已经",
+      "得",
+      "从",
+      "虽然"
+    ],
+    "items": [
+      {
+        "id": "exam-practice-31",
+        "text": "他 跑 ＿＿ 很 快。",
+        "answer": "C",
+        "topic": "leisure",
+        "why": "得 links a verb to how well or how fast it is done."
+      },
+      {
+        "id": "exam-practice-32",
+        "text": "我 ＿＿ 小 就 喜欢 画 画。",
+        "answer": "D",
+        "topic": "personal",
+        "why": "从小 means since childhood."
+      },
+      {
+        "id": "exam-practice-33",
+        "text": "妈妈 不 ＿＿ 我 晚上 出去。",
+        "answer": "A",
+        "topic": "social",
+        "why": "让 means to let. Mum does not let the speaker go out at night."
+      },
+      {
+        "id": "exam-practice-34",
+        "text": "这 件 衣服 ＿＿ 很 漂亮，但是 太 贵 了。",
+        "answer": "E",
+        "topic": "shopping",
+        "why": "虽然 … 但是 means although … still."
+      },
+      {
+        "id": "exam-practice-35",
+        "text": "我 ＿＿ 吃 过2 晚饭 了。",
+        "answer": "B",
+        "topic": "food-preferences",
+        "why": "已经 … 了 means already."
+      }
+    ]
+  },
+  {
+    "title": "HSK 2 · Reading 3 · Match the sentence with its reply",
+    "choices": [
+      "我 爸爸 给 我 买 的。",
+      "好 的，我 一会儿 就 来。",
+      "因为 我 生病 了。",
+      "没关系，下 次 别 忘 了。",
+      "不 远，走路 十 分钟 就 到 了。"
+    ],
+    "items": [
+      {
+        "id": "exam-practice-36",
+        "text": "你 昨天 为什么 没 来 上课？",
+        "answer": "C",
+        "topic": "school-life",
+        "why": "为什么 asks why. The reply gives the reason, illness."
+      },
+      {
+        "id": "exam-practice-37",
+        "text": "你 家 离 学校 远 吗？",
+        "answer": "E",
+        "topic": "surroundings",
+        "why": "离 … 远 asks about distance. It is a ten-minute walk."
+      },
+      {
+        "id": "exam-practice-38",
+        "text": "你 的 新 手表 真 好看，是 在 哪儿 买 的？",
+        "answer": "A",
+        "topic": "shopping",
+        "why": "The watch was bought by the speaker's father."
+      },
+      {
+        "id": "exam-practice-39",
+        "text": "饭 做 好 了，快 来 吃 吧！",
+        "answer": "B",
+        "topic": "traditional-food",
+        "why": "快来吃吧 is an invitation to come and eat. The reply says they are coming."
+      },
+      {
+        "id": "exam-practice-40",
+        "text": "对不起，我 忘 了 拿 你 的 书。",
+        "answer": "D",
+        "topic": "social",
+        "why": "没关系 answers an apology."
+      }
+    ]
+  },
+  {
+    "title": "HSK 2 · Reading 3 · Match the sentence with its reply",
+    "choices": [
+      "好 多 了，谢谢 你。",
+      "我 想 去 北京 旅游。",
+      "是 的，我 妻子 是 中国 人。",
+      "他 去 洗手间 了，一会儿 就 回来。",
+      "我 喜欢 画 画，也 喜欢 唱 歌。"
+    ],
+    "items": [
+      {
+        "id": "exam-practice-41",
+        "text": "王 老师 在 哪儿？我 找 他 有 事。",
+        "answer": "D",
+        "topic": "work",
+        "why": "The question asks where Teacher Wang is. He has gone to the toilet."
+      },
+      {
+        "id": "exam-practice-42",
+        "text": "你 的 身体 怎么样 了？",
+        "answer": "A",
+        "topic": "health",
+        "why": "身体怎么样 asks about health. 好多了 means much better."
+      },
+      {
+        "id": "exam-practice-43",
+        "text": "你 有 什么 爱好？",
+        "answer": "E",
+        "topic": "leisure",
+        "why": "爱好 means hobby. The reply names drawing and singing."
+      },
+      {
+        "id": "exam-practice-44",
+        "text": "你 的 汉语 说 得 这么 好，你 家 有 中国 人 吗？",
+        "answer": "C",
+        "topic": "personal",
+        "why": "The question asks about a Chinese family member. The reply mentions a Chinese wife."
+      },
+      {
+        "id": "exam-practice-45",
+        "text": "过年 的 时候 你 想 做 什么？",
+        "answer": "B",
+        "topic": "events",
+        "why": "过年 is Chinese New Year. The reply names a trip to Beijing."
+      }
+    ]
+  },
+  {
+    "title": "HSK 2 · Reading 4 · Read and answer the question",
+    "items": [
+      {
+        "id": "exam-practice-46",
+        "text": "我 爱 跳舞，但是 我 不 会 唱 歌。 / 他 怎么样？",
+        "choices": [
+          "不 喜欢 跳舞",
+          "喜欢 跳舞",
+          "会 唱 歌"
+        ],
+        "answer": "B",
+        "topic": "leisure",
+        "why": "爱跳舞 means loving to dance. He cannot sing."
+      },
+      {
+        "id": "exam-practice-47",
+        "text": "小 王 的 个子 很 高，他 每 天 下午 都 去 打 篮球。 / 小 王 下午 做 什么？",
+        "choices": [
+          "打 篮球",
+          "踢 足球",
+          "游泳"
+        ],
+        "answer": "A",
+        "topic": "leisure",
+        "why": "每天下午都去打篮球 means he plays basketball every afternoon."
+      },
+      {
+        "id": "exam-practice-48",
+        "text": "这 家 饭馆 的 菜 很 好吃，也 不 贵，所以 来 吃 饭 的 人 很 多。 / 这 家 饭馆 怎么样？",
+        "choices": [
+          "很 贵",
+          "人 很 少",
+          "菜 很 好吃"
+        ],
+        "answer": "C",
+        "topic": "traditional-food",
+        "why": "菜很好吃 means the food is good. The restaurant is cheap and busy."
+      },
+      {
+        "id": "exam-practice-49",
+        "text": "我 的 手机 坏 了，明天 我 要 去 商场 买 一 个 新 的。 / 他 明天 要 去 哪儿？",
+        "choices": [
+          "医院",
+          "商场",
+          "学校"
+        ],
+        "answer": "B",
+        "topic": "shopping",
+        "why": "去商场 means going to the shopping centre."
+      },
+      {
+        "id": "exam-practice-50",
+        "text": "今天 是 晴 天，不 冷 也 不 热，我们 去 外面 跑步 吧。 / 今天 天气 怎么样？",
+        "choices": [
+          "下雨 了",
+          "很 冷",
+          "是 晴 天"
+        ],
+        "answer": "C",
+        "topic": "weather",
+        "why": "晴天 is a sunny day."
+      }
+    ]
+  },
+  {
+    "title": "HSK 2 · Everyday reading · Find the information",
+    "items": [
+      {
+        "id": "everyday-reading-1",
+        "text": "洗手间：往 前 走，在 右边。 / 洗手间 在 哪儿？",
+        "choices": [
+          "前面 右边",
+          "前面 左边",
+          "后面"
+        ],
+        "answer": "A",
+        "topic": "surroundings",
+        "why": "The sign says to go straight ahead; the toilet is on the right."
+      },
+      {
+        "id": "everyday-reading-2",
+        "text": "姓名：王 先生 / 机票：去 北京 / 时间：十 月 五 号 上午 九 点 / 王 先生 几 号 去 北京？",
+        "choices": [
+          "十 月 五 号",
+          "十 月 九 号",
+          "五 月 十 号"
+        ],
+        "answer": "A",
+        "topic": "transport",
+        "why": "The ticket is for October 5."
+      },
+      {
+        "id": "everyday-reading-3",
+        "text": "药店 / 上午：八 点 到 十 二 点 / 下午：两 点 到 六 点 / 星期日 不 开 门。 / 星期日 药店 开 门 吗？",
+        "choices": [
+          "开",
+          "不 开",
+          "下午 开"
+        ],
+        "answer": "B",
+        "topic": "health",
+        "why": "星期日不开门 means it is closed on Sunday."
+      },
+      {
+        "id": "everyday-reading-4",
+        "text": "我 今天 晚上 有 事，会 晚 一点儿 回来。你们 别 等 我 吃 饭 了。妻子 / 她 为什么 晚 回来？",
+        "choices": [
+          "生病 了",
+          "有 事",
+          "在 旅游"
+        ],
+        "answer": "B",
+        "topic": "social",
+        "why": "有事 means she has something to do this evening."
+      },
+      {
+        "id": "everyday-reading-5",
+        "text": "门票 / 大 人：四 十 元 / 小孩儿：二 十 元 / 小孩儿 的 门票 多少 钱？",
+        "choices": [
+          "四 十 元",
+          "二 十 元",
+          "十 元"
+        ],
+        "answer": "B",
+        "topic": "leisure",
+        "why": "The ticket board lists children at twenty yuan."
+      },
+      {
+        "id": "everyday-reading-6",
+        "text": "高中 二 班 / 星期 二：上午 考试，下午 打 篮球 / 星期 四：上午 上课，下午 跑步 / 星期 二 下午 做 什么？",
+        "choices": [
+          "考试",
+          "打 篮球",
+          "跑步"
+        ],
+        "answer": "B",
+        "topic": "school-life",
+        "why": "On Tuesday afternoon the class plays basketball."
+      },
+      {
+        "id": "everyday-reading-7",
+        "text": "星期 六：晴 / 星期日：阴，下午 有 雨 / 哪 天 可能 下雨？",
+        "choices": [
+          "星期 六",
+          "星期日 上午",
+          "星期日 下午"
+        ],
+        "answer": "C",
+        "topic": "weather",
+        "why": "The forecast gives rain on Sunday afternoon."
+      },
+      {
+        "id": "everyday-reading-8",
+        "text": "红茶：十 五 元 / 绿茶：十 二 元 / 咖啡：二 十 元 / 奶茶：十 八 元 / 什么 最 贵？",
+        "choices": [
+          "红茶",
+          "奶茶",
+          "咖啡"
+        ],
+        "answer": "C",
+        "topic": "traditional-food",
+        "why": "Coffee, at twenty yuan, is the most expensive."
+      }
+    ]
+  }
+]

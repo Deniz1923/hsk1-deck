@@ -1,0 +1,303 @@
+# word | meaning | hint (tells similar words apart) | sentence | translation
+# Order = the order you learn them. The build checks sentences against it.
+# Separate sentence words with spaces. Punctuation also marks a word boundary.
+你好|hello||你好！|Hello!
+老师|teacher||老师，你好！|Hello, teacher!
+谢谢|thank you||谢谢 老师！|Thank you, teacher!
+不客气|you're welcome||“谢谢！”“不客气！”|"Thank you!" "You're welcome!"
+再见|goodbye||老师，再见！|Goodbye, teacher!
+对不起|sorry||老师，对不起！|Sorry, teacher!
+没关系|it doesn't matter; that's OK|a reply to 对不起; 没事 is more casual|“对不起！”“没关系！”|"Sorry!" "That's OK!"
+我|I; me||我 是 老师。|I am a teacher.
+是|to be (am, is, are)||我 是 学生。|I am a student.
+学生|student||你 是 学生。|You are a student.
+你|you|one person, informal|谢谢 你！|Thank you!
+吗|(makes a yes/no question)||你 是 学生 吗？|Are you a student?
+不|not; no||我 不 是 老师。|I am not a teacher.
+他|he; him||他 是 学生 吗？|Is he a student?
+她|she; her||她 不 是 老师。|She is not a teacher.
+人|person; people||他 是 中国 人。|He is Chinese.
+中国|China||我 不 是 中国 人。|I am not Chinese.
+也|also; too||她 也 是 中国 人。|She is Chinese too.
+我们|we; us||我们 是 学生。|We are students.
+你们|you|more than one person|你们 是 中国 人 吗？|Are you (all) Chinese?
+他们|they; them|men, or men and women|他们 也 是 学生。|They are students too.
+她们|they; them|only women|她们 是 老师 吗？|Are they teachers?
+都|all; both||我们 都 是 学生。|We are all students.
+同学|classmate||他 是 我 同学。|He is my classmate.
+们|(plural ending for people)||同学 们，再见！|Goodbye, classmates!
+朋友|friend||她 是 我 的 朋友。|She is my friend.
+的|(links an owner or a description to a noun)||他 是 我们 的 老师。|He is our teacher.
+这|this|usually before a measure word, as in 这个 and 这本|这 是 我 的 朋友。|This is my friend.
+那|that|usually before a measure word, as in 那个 and 那本|那 是 我 的 老师。|That is my teacher.
+什么|what||这 是 什么？|What is this?
+谁|who (shéi or shuí)||他 是 谁？|Who is he?
+哪|which|before a measure word or 国, as in 哪个 and 哪国|你 是 哪 国 人？|What nationality are you?
+国|country||你 朋友 是 哪 国 人？|What nationality is your friend?
+叫|to be called||他 叫 什么？|What is he called?
+名字|name||你 叫 什么 名字？|What is your name?
+认识|to know (a person); to meet||你 认识 他 吗？|Do you know him?
+很|very; often unstressed in a plain description||认识 你 很 高兴！|Nice to meet you!
+高兴|happy; glad||老师 很 高兴。|The teacher is happy.
+好|good||她 是 我 的 好 朋友。|She is my good friend.
+呢|and ...? what about ...?||我 很 好，你 呢？|I'm fine, and you?
+您|you|polite|您 是 王 老师 吗？|Are you Teacher Wang?
+请问|excuse me, may I ask...||请问，您 是 李 老师 吗？|Excuse me, are you Teacher Li?
+大家|everyone||大家 好！|Hello, everyone!
+先生|Mr.; sir||王 先生，您 好！|Hello, Mr. Wang!
+女士|Ms.; madam||李 女士，您 好！|Hello, Ms. Li!
+有|to have; there is||我 有 中国 朋友。|I have Chinese friends.
+个|(general measure word)||你 有 一 个 好 老师。|You have a good teacher.
+一|one||我 有 一 个 中国 朋友。|I have one Chinese friend.
+两|two|of something, before a measure word|我 有 两 个 老师。|I have two teachers.
+三|three||她 有 三 个 学生。|She has three students.
+几|how many; a few|small numbers|你 有 几 个 中国 朋友？|How many Chinese friends do you have?
+没有|to not have; there isn't||我 没有 中国 朋友。|I don't have any Chinese friends.
+家|home; family||这 是 我 的 家。|This is my home.
+口|(measure word for family members); mouth||你 家 有 几 口 人？|How many people are in your family?
+四|four||我 家 有 四 口 人。|There are four people in my family.
+五|five||他 家 有 五 口 人。|There are five people in his family.
+六|six||他们 家 有 六 口 人。|There are six people in their family.
+七|seven||她 有 七 个 学生。|She has seven students.
+八|eight||我 认识 八 个 中国 人。|I know eight Chinese people.
+九|nine||我们 有 九 个 老师。|We have nine teachers.
+十|ten||我 有 十 个 好 朋友。|I have ten good friends.
+二|two|for counting, dates, 12 and 20|她 有 十 二 个 学生。|She has twelve students.
+爸爸|dad||这 是 我 爸爸。|This is my dad.
+妈妈|mom||我 妈妈 是 老师。|My mom is a teacher.
+和|and; with||这 是 我 爸爸 和 妈妈。|These are my dad and mom.
+哥哥|older brother||我 有 一 个 哥哥。|I have an older brother.
+姐姐|older sister||你 有 姐姐 吗？|Do you have an older sister?
+弟弟|younger brother||我 没有 弟弟。|I don't have a younger brother.
+妹妹|younger sister||我 有 两 个 妹妹。|I have two younger sisters.
+家人|family members||他们 都 是 我 的 家人。|They are all my family.
+儿子|son||这 是 他 儿子。|This is his son.
+女儿|daughter||他们 有 一 个 儿子 和 两 个 女儿。|They have one son and two daughters.
+孩子|child||你 有 孩子 吗？|Do you have children?
+岁|years old||我 儿子 六 岁。|My son is six years old.
+大|big; old (age)||他 家 很 大。|His home is big.
+小|small; young||我 家 很 小。|My home is small.
+这个|this one; this|这 + the general measure word 个|这个 人 是 谁？|Who is this person?
+那个|that one; that|那 + the general measure word 个|那个 人 是 我 哥哥。|That person is my older brother.
+哪个|which one|哪 + the general measure word 个|哪个 人 是 你 爸爸？|Which person is your dad?
+男|male||他 是 男 老师。|He is a male teacher.
+女|female||我 有 两 个 女 同学。|I have two female classmates.
+男朋友|boyfriend||他 是 我 姐姐 的 男朋友。|He is my older sister's boyfriend.
+女朋友|girlfriend||你 有 女朋友 吗？|Do you have a girlfriend?
+这些|these||这些 人 是 谁？|Who are these people?
+那些|those||那些 学生 是 中国 人。|Those students are Chinese.
+哪些|which ones|plural|哪些 人 是 你 的 同学？|Which people are your classmates?
+多|many; much; more (before an action); how (before a quality)||我 有 很 多 朋友。|I have many friends.
+少|few; little; to be short of||他 的 朋友 很 少。|He has few friends.
+多少|how many; how much|any number, often large|你们 有 多少 个 学生？|How many students do you have?
+吃|to eat||你 吃 什么？|What are you eating?
+喝|to drink||你 喝 什么？|What are you drinking?
+水|water||我 喝 水。|I drink water.
+茶|tea||我 爸爸 喝 茶。|My dad drinks tea.
+牛奶|milk||孩子 们 喝 牛奶。|The children drink milk.
+想|would like to; to think||我 想 喝 茶。|I'd like to drink tea.
+要|to want; to be going to|stronger than "would like"|我 要 喝 水。|I want to drink water.
+菜|dish; vegetables||这 是 什么 菜？|What dish is this?
+饭|meal; cooked rice|any meal, as in 吃饭 and 早饭|我 想 吃 饭。|I'd like to eat (a meal).
+米饭|cooked rice|rice itself, as opposed to a meal|我 吃 米饭，你 呢？|I'm having rice, and you?
+面条儿|noodles||你 想 吃 面条儿 吗？|Would you like to eat noodles?
+包子|steamed stuffed bun||我 要 两 个 包子。|I want two steamed buns.
+饺子|dumplings||妈妈 的 饺子 很 好吃。|Mom's dumplings are tasty.
+好吃|tasty||这个 菜 很 好吃。|This dish is tasty.
+鸡蛋|egg||我 吃 两 个 鸡蛋。|I eat two eggs.
+面包|bread||他 吃 面包，喝 牛奶。|He eats bread and drinks milk.
+水果|fruit||我 家 有 很 多 水果。|There is a lot of fruit at my home.
+苹果|apple||我 要 三 个 苹果。|I want three apples.
+喜欢|to like||我 喜欢 喝 茶。|I like drinking tea.
+爱|to love||我 爱 我 的 家人。|I love my family.
+做|to do; to make||你 想 做 什么？|What would you like to do?
+做饭|to cook||我 爸爸 喜欢 做饭。|My dad likes cooking.
+杯子|cup; glass||这 是 谁 的 杯子？|Whose cup is this?
+太|too; so||这个 杯子 太 小 了！|This cup is too small!
+了|(action completed, or a new situation)||我 吃 了 三 个 包子。|I ate three steamed buns.
+真|really||你 妈妈 做 的 菜 真 好吃！|The food your mom makes is really tasty!
+请|please; to invite||请 喝 茶！|Please have some tea!
+一点儿|a little; a bit|a small amount; before an adjective, use 有点儿|请 喝 一点儿 水。|Please drink a little water.
+一些|some; a few|before a noun, as in 一些水果|我 想 吃 一些 水果。|I'd like to eat some fruit.
+吧|(makes a suggestion: let's...)||我们 吃 饭 吧！|Let's eat!
+买|to buy||你 想 买 什么？|What would you like to buy?
+卖|to sell||他们 卖 水果。|They sell fruit.
+钱|money||我 没有 钱。|I have no money.
+块|yuan (Chinese money); piece|spoken|这个 面包 五 块 钱。|This bread is five yuan.
+元|yuan (Chinese money)|written|这个 杯子 十 元。|This cup is ten yuan.
+百|hundred||我 有 一 百 块 钱。|I have one hundred yuan.
+千|thousand||他 有 三 千 块 钱。|He has three thousand yuan.
+零|zero||那些 水果 一 百 零 五 块。|That fruit is 105 yuan.
+一半|half||这些 苹果，一半 是 你 的。|Half of these apples are yours.
+贵|expensive||这个 太 贵 了！|This is too expensive!
+便宜|cheap||这些 水果 真 便宜！|This fruit is really cheap!
+东西|thing; stuff||你 买 了 什么 东西？|What things did you buy?
+商店|shop; store|the general word; 店 appears in 书店 and 饭店|这个 商店 卖 什么？|What does this shop sell?
+店|shop; store|short form, as in 书店 and 饭店|那个 店 很 小。|That shop is small.
+超市|supermarket||超市 的 水果 很 便宜。|The supermarket's fruit is cheap.
+衣服|clothes||我 想 买 衣服。|I'd like to buy clothes.
+件|(measure word for clothes and matters)||我 买 了 两 件 衣服。|I bought two pieces of clothing.
+穿|to wear; to put on||你 想 穿 哪 件 衣服？|Which piece of clothing would you like to wear?
+漂亮|pretty; beautiful||你 女儿 真 漂亮！|Your daughter is really pretty!
+好看|good-looking; good (book, film)|好 + 看: good to look at|这 件 衣服 好看 吗？|Does this piece of clothing look good?
+新|new||这 是 我 的 新 衣服。|These are my new clothes.
+去|to go||你 去 哪儿？|Where are you going?
+哪儿|where|same as 哪里, more common in the north|你 家 在 哪儿？|Where is your home?
+在|at or in (time or place); to be at; (action in progress)||我 爸爸 在 家。|My dad is at home.
+哪里|where|same as 哪儿, more common in the south|超市 在 哪里？|Where is the supermarket?
+这儿|here|same as 这里, more common in the north|我 在 这儿！|I'm here!
+那儿|there|same as 那里, more common in the north|你 的 衣服 在 那儿。|Your clothes are there.
+这里|here|same as 这儿, more common in the south|这里 有 很 多 商店。|There are many shops here.
+那里|there|same as 那儿, more common in the south|那里 没有 超市。|There is no supermarket there.
+这边|this side; over here||商店 在 这边。|The shop is over here.
+那边|that side; over there||我 家 在 那边。|My home is over there.
+来|to come||你 来 我 家 吃 饭 吧！|Come to my home to eat!
+到|to arrive||我 到 家 了。|I've arrived home.
+回|to return; to go back||我 想 回 家。|I want to go home.
+住|to live; to stay||你 住 在 哪儿？|Where do you live?
+书|book||这 是 谁 的 书？|Whose book is this?
+本|(measure word for books)||我 买 了 三 本 书。|I bought three books.
+桌子|table; desk||我 想 买 一 个 新 桌子。|I'd like to buy a new table.
+椅子|chair||这个 椅子 是 我 的。|This chair is mine.
+上|on; above; to go up; to attend (class)||书 在 桌子 上。|The book is on the table.
+下|under; below; to go down or get off; (counts brief actions)||椅子 下 有 一 个 苹果。|There is an apple under the chair.
+里|in; inside||杯子 里 有 水。|There is water in the cup.
+外|outside; foreign|short form, as in 国外|他 住 在 国 外。|He lives abroad.
+外边|outside|a place word, as in 在外边|孩子 们 在 外边。|The children are outside.
+前|front; before||前 边 有 一 个 超市。|There is a supermarket ahead.
+边|side|added to front, back, inside...|超市 在 我 家 后 边。|The supermarket is behind my home.
+后|back; behind; after||商店 后 边 是 我 家。|Behind the shop is my home.
+房间|room||我 的 房间 很 小。|My room is small.
+饭店|restaurant; hotel||那个 饭店 的 菜 很 好吃。|That restaurant's food is tasty.
+医院|hospital||医院 在 超市 前 边。|The hospital is in front of the supermarket.
+医生|doctor||我 姐姐 是 医生。|My older sister is a doctor.
+学校|school||我们 的 学校 很 大。|Our school is big.
+书店|bookstore||学校 里 有 一 个 书店。|There is a bookstore in the school.
+公司|company||他 的 公司 很 大。|His company is big.
+工作|to work; job||你 在 哪里 工作？|Where do you work?
+大学|university||我 姐姐 在 大学 工作。|My older sister works at a university.
+大学生|university student||我 哥哥 是 大学生。|My older brother is a university student.
+中学|middle school; high school||他 在 中学 工作。|He works at a middle school.
+中学生|middle school or high school student||我 妹妹 是 中学生。|My younger sister is a middle school student.
+小学|primary school||小学 在 医院 后 边。|The primary school is behind the hospital.
+小学生|primary school student||他 儿子 是 小学生。|His son is a primary school student.
+小朋友|child; kid|friendly way to address one|小朋友，你 几 岁？|How old are you, little one?
+学|to learn; to study|usually with an object, as in 学汉语|你 想 学 什么？|What would you like to learn?
+学习|to learn; to study|can stand alone, as in 他在学习|他 在 学校 学习。|He studies at school.
+汉语|Chinese language|汉 as in 汉字|我 学习 汉语。|I study Chinese.
+中文|Chinese language|中 as in 中国; common for written Chinese, as in 中文书|我 喜欢 学 中文。|I like learning Chinese.
+说|to speak; to say||老师 说 什么？|What is the teacher saying?
+会|can; to know how to; will|a learned skill|我 会 说 汉语。|I can speak Chinese.
+字|character; written word|any written character or word|这 是 什么 字？|What character is this?
+汉字|Chinese character|Chinese characters specifically|我 会 写 十 个 汉字。|I can write ten Chinese characters.
+写|to write||这个 字，你 会 写 吗？|Can you write this character?
+读|to read; to read aloud||请 读 这个 字。|Please read this character.
+读书|to read books; to study||我 儿子 喜欢 读书。|My son likes reading.
+听|to listen||请 听 老师 说话。|Please listen to the teacher speak.
+看|to look; to watch; to read||我 喜欢 看 书。|I like reading.
+说话|to talk||他 不 喜欢 说话。|He doesn't like talking.
+问|to ask||你 去 问 老师 吧。|Go and ask the teacher.
+问题|question; problem||我 有 一 个 问题。|I have a question.
+课|class; lesson||你 有 汉语 课 吗？|Do you have Chinese class?
+第|(makes order numbers: first, second...)||这 是 第 一 课。|This is lesson one.
+给|to give; to; for||请 给 我 一点儿 水。|Please give me a little water.
+对|right; correct; to, towards||对，我 是 学生。|Right, I'm a student.
+知道|to know (a fact)||我 不 知道 他 叫 什么。|I don't know what he is called.
+觉得|to think; to feel||你 觉得 这 本 书 好看 吗？|Do you think this book is good?
+怎么|how (to do something)||这个 字 怎么 读？|How do you read this character?
+怎么样|how is it? how about...?||这个 饭店 怎么样？|How is this restaurant?
+能|can; to be able to|circumstances allow it|你 能 来 我 家 吗？|Can you come to my home?
+可以|may; can; acceptable||我 可以 问 一 个 问题 吗？|May I ask a question?
+不要|don't||请 不要 说话。|Please don't talk.
+还|also; still||我 还 想 买 一 本 书。|I'd also like to buy a book.
+再|again; once more||请 再 读 一下。|Please read it again.
+一下|a bit; briefly|after a verb|请 看 一下 这个 字。|Please take a look at this character.
+事|matter; thing to do||你 有 什么 事？|What do you need?
+没事|it's nothing; never mind|a casual reply to an apology; also "I'm fine"|“对不起！”“没事！”|"Sorry!" "It's nothing!"
+今天|today||你 今天 有 课 吗？|Do you have class today?
+明天|tomorrow||明天 我 不 去 学校。|I'm not going to school tomorrow.
+昨天|yesterday||昨天 我 在 家。|I was at home yesterday.
+天|day; sky||我 在 北京 住 了 五 天。|I stayed in Beijing for five days.
+年|year||我 在 中国 住 了 两 年。|I lived in China for two years.
+月|month; moon||我 八 月 去 中国。|I'm going to China in August.
+号|day of the month; number|spoken|今天 几 号？|What's the date today?
+日|day of the month|written|今天 是 九 月 十 日。|Today is September 10.
+今年|this year||你 儿子 今年 几 岁？|How old is your son this year?
+明年|next year||明年 我 想 去 中国。|I'd like to go to China next year.
+去年|last year||他 去年 在 北京 工作。|He worked in Beijing last year.
+星期|week||今天 星期 几？|What day of the week is it?
+星期天|Sunday|spoken|星期天 你 想 做 什么？|What would you like to do on Sunday?
+星期日|Sunday|written|明天 是 星期日。|Tomorrow is Sunday.
+点|o'clock; dot||你 几 点 回 家？|What time are you going home?
+分|minute|on the clock|现在 九 点 十 分。|It is 9:10 now.
+现在|now||现在 几 点？|What time is it now?
+半|half|as in 七点半, half past; 一半 is half of something|我 七 点 半 去 学校。|I go to school at half past seven.
+分钟|minute|a length of time|他 说 了 二 十 分钟。|He talked for twenty minutes.
+小时|hour||他 学习 了 两 个 小时。|He studied for two hours.
+时间|time|you have it or you don't|我 没有 时间。|I don't have time.
+时候|time; moment|as in "when"|你 什么 时候 去 中国？|When are you going to China?
+早上|early morning||早上 你 吃 什么？|What do you eat in the morning?
+上午|morning|after breakfast, before noon|我 上午 有 课。|I have class in the morning.
+中午|noon||中午 我们 吃 饺子 吧。|Let's eat dumplings at noon.
+下午|afternoon||下午 你 有 时间 吗？|Do you have time in the afternoon?
+晚上|evening; night||晚上 我 在 家 看 书。|In the evening I read at home.
+白天|daytime||他 白天 工作，晚上 学习。|He works in the daytime and studies in the evening.
+早|early||现在 太 早 了。|It's too early now.
+晚|late||太 晚 了，我 要 回 家。|It's too late, I'm going home.
+早饭|breakfast||你 吃 早饭 了 吗？|Have you eaten breakfast?
+午饭|lunch||我 中午 在 公司 吃 午饭。|I eat lunch at the company at noon.
+晚饭|dinner||今天 妈妈 做 晚饭。|Mom is making dinner today.
+起床|to get up||我 早上 六 点 起床。|I get up at six in the morning.
+睡觉|to sleep; to go to bed|the usual word for sleeping or going to bed|你 几 点 睡觉？|What time do you go to bed?
+睡|to sleep|with a length of time, as in 睡了八个小时|他 睡 了 八 个 小时。|He slept for eight hours.
+上班|to go to work||爸爸 八 点 上班。|Dad goes to work at eight.
+下班|to finish work||你 今天 几 点 下班？|What time do you finish work today?
+上学|to go to school||孩子 们 七 点 半 上学。|The children go to school at half past seven.
+上课|to have class; to start class||我们 九 点 上课。|We have class at nine.
+下课|to finish class||下课 了，我们 回 家 吧。|Class is over, let's go home.
+休息|to rest||你 休息 一下 吧。|Take a rest.
+忙|busy||你 今天 忙 吗？|Are you busy today?
+车|car; vehicle||这 是 谁 的 车？|Whose car is this?
+开|to drive; to open; to turn on|also to turn on, as in 开电视|我 开 爸爸 的 车。|I drive Dad's car.
+开车|to drive|开 + 车: to drive a car|你 会 开车 吗？|Can you drive?
+坐|to sit; to travel by||请 坐 在 这儿。|Please sit here.
+出租车|taxi||我们 坐 出租车 吧。|Let's take a taxi.
+火车|train||我 坐 火车 去 北京。|I'm taking the train to Beijing.
+飞机|plane||他 坐 飞机 来 中国。|He is coming to China by plane.
+手机|mobile phone||我 的 手机 在 哪儿？|Where is my phone?
+电话|telephone; phone call||你 的 电话 是 多少？|What is your phone number?
+打电话|to make a phone call||他 在 给 妈妈 打电话。|He is phoning his mom.
+喂|hello|on the phone|喂，请问 李 老师 在 吗？|Hello, is Teacher Li there, please?
+电脑|computer||我 想 买 一 个 新 电脑。|I'd like to buy a new computer.
+电视|television||晚上 我们 看 电视。|In the evening we watch TV.
+电影|movie||你 喜欢 看 什么 电影？|What movies do you like?
+电影院|cinema||电影院 在 超市 后 边。|The cinema is behind the supermarket.
+找|to look for||请问，您 找 谁？|Excuse me, who are you looking for?
+正在|in the middle of (doing)|stresses that it is happening right now|他 正在 打电话。|He is on the phone right now.
+唱|to sing||她 在 唱 什么 歌？|What song is she singing?
+歌|song||我 喜欢 听 中文 歌。|I like listening to Chinese songs.
+好听|nice to listen to||这个 歌 真 好听！|This song is really nice!
+玩|to play; to have fun||孩子 们 在 外边 玩。|The children are playing outside.
+好玩儿|fun||北京 好玩儿 吗？|Is Beijing fun?
+听见|to hear||你 听见 了 吗？|Did you hear that?
+看见|to see|notice with your eyes|我 看见 他 了。|I saw him.
+见|to see; to meet|also to meet someone, as in 明天见|明天 见！|See you tomorrow!
+天气|weather||今天 天气 怎么样？|How is the weather today?
+热|hot||今天 太 热 了！|It's too hot today!
+冷|cold||北京 冷 吗？|Is Beijing cold?
+雨|rain||外边 的 雨 很 大。|The rain outside is heavy.
+下雨|to rain||明天 会 下雨 吗？|Will it rain tomorrow?
+雪|snow||昨天 下 雪 了。|It snowed yesterday.
+有点儿|a bit; somewhat|before an adjective, a mild complaint|今天 有点儿 冷。|It's a bit cold today.
+非常|extremely||我 非常 喜欢 这个 电影。|I really like this movie.
+猫|cat||你 喜欢 猫 吗？|Do you like cats?
+狗|dog||我 家 有 两 只 狗。|We have two dogs at home.
+只|(measure word for animals)||那 只 猫 真 漂亮。|That cat is really beautiful.
+它|it|an animal or thing|这 是 我 的 狗，我 很 爱 它。|This is my dog, I love it very much.
+它们|they; them|animals or things|它们 是 谁 的 狗？|Whose dogs are they?
+病|illness; to be ill|noun or verb, as in 我病了|我 病 了，不 能 去 上班。|I'm ill and can't go to work.
+生病|to get ill|to fall ill, as in 他生病了|他 昨天 生病 了。|He got ill yesterday.
+看病|to see a doctor||我 下午 去 医院 看病。|I'm going to the hospital to see a doctor this afternoon.
+有的|some|used in pairs: some..., some...|有的 人 喝 茶，有的 人 喝 水。|Some people drink tea, some drink water.
+有些|some; certain|can start a sentence, as in 有些字…|有些 字 我 不 会 写。|There are some characters I can't write.
+些|some|after 这, 那 or a verb, as in 这些 and 买些|我 想 买 些 水果。|I'd like to buy some fruit.

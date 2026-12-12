@@ -1,0 +1,27 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build/audio transient files
+build/audio_failures.json
+build/tts_test*
+audio/.tmp_*
+*.tmp
+
+# OS/editor metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local secrets and environment files
+.env
+.env.*
+
+# The generated deck, manifest, hashes, and audio files are intentionally
+# committed. Do not add patterns for build/*.apkg, build/*.json, or audio/*.mp3.

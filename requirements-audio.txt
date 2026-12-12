@@ -1,0 +1,7 @@
+# Only needed to make clips that audio/ does not have yet (src/build.py) and to check them
+# (scripts/check_audio.py). Use Python 3.12 and, in practice, an NVIDIA GPU with 8 GB of memory.
+qwen-tts==0.1.1
+soundfile==0.14.0
+funasr==1.4.29
+modelscope==1.40.3
+pypinyin==0.55.0

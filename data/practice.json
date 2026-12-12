@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Listening 1 · Choose the picture for the word",
+    "pictures": true,
+    "items": [
+      {"id": "exam-practice-1", "text": "苹果", "choices": ["🍎", "🥚", "🥟"], "answer": "A", "topic": "objects", "why": "苹果 means apple."},
+      {"id": "exam-practice-2", "text": "飞机", "choices": ["🚕", "✈️", "🚆"], "answer": "B", "topic": "transport", "why": "飞机 is an airplane."},
+      {"id": "exam-practice-3", "text": "电脑", "choices": ["📱", "📺", "💻"], "answer": "C", "topic": "objects", "why": "电脑 is a computer. 手机 is a mobile phone and 电视 is a television."},
+      {"id": "exam-practice-4", "text": "牛奶", "choices": ["🍵", "🥛", "💧"], "answer": "B", "topic": "food-preferences", "why": "牛奶 means milk."},
+      {"id": "exam-practice-5", "text": "狗", "choices": ["🐕", "🐈", "🐄"], "answer": "A", "topic": "objects", "why": "狗 is a dog. 猫 is a cat."}
+    ]
+  },
+  {
+    "title": "Listening 2 · Choose the best reply",
+    "items": [
+      {"id": "exam-practice-6", "text": "你 的 手机 在 哪里？", "choices": ["他 是 老师。", "在 桌子 上。", "八 点。"], "answer": "B", "topic": "objects", "why": "在哪里 asks where the phone is. 在桌子上 means it is on the table."},
+      {"id": "exam-practice-7", "text": "你 想 吃 什么？", "choices": ["我 想 吃 米饭。", "我 是 学生。", "他 在 家。"], "answer": "A", "topic": "food-preferences", "why": "想吃什么 asks what someone would like to eat. The reply names a food."},
+      {"id": "exam-practice-8", "text": "请问，今天 星期 几？", "choices": ["在 学校。", "有 三 个。", "星期 四。"], "answer": "C", "topic": "events", "why": "星期几 asks for a day of the week. 星期四 is Thursday."},
+      {"id": "exam-practice-9", "text": "你 今天 忙 吗？", "choices": ["我 是 李 老师。", "我 今天 不 忙。", "三 块 钱。"], "answer": "B", "topic": "work", "why": "忙吗 asks whether someone is busy. The reply says they are free today."},
+      {"id": "exam-practice-10", "text": "谢谢 你！", "choices": ["不客气！", "请问！", "你 多 大？"], "answer": "A", "topic": "social", "why": "不客气 is the usual reply to 谢谢."}
+    ]
+  },
+  {
+    "title": "Listening 3 · Match the dialogue to a picture",
+    "pictures": true,
+    "choices": ["🚕", "🥟", "🐈", "❄️", "📚"],
+    "items": [
+      {"id": "exam-practice-11", "text": "你 想 吃 什么？ / 我 想 吃 饺子。", "answer": "B", "topic": "traditional-food", "why": "The second speaker wants 饺子, dumplings."},
+      {"id": "exam-practice-12", "text": "北京 今天 下雨 吗？ / 不 下雨，下 雪 了。", "answer": "D", "topic": "weather", "why": "The second speaker says it is snowing, 下雪了."},
+      {"id": "exam-practice-13", "text": "你 怎么 去 公司？ / 我 坐 出租车 去。", "answer": "A", "topic": "transport", "why": "The second speaker is going by 出租车, taxi."},
+      {"id": "exam-practice-14", "text": "你 午饭 后 想 做 什么？ / 我 想 看 书。", "answer": "E", "topic": "leisure", "why": "看书 means reading books."},
+      {"id": "exam-practice-15", "text": "那边 有 狗 吗？ / 没有，那里 有 一 只 猫。", "answer": "C", "topic": "surroundings", "why": "The second speaker says there is a cat, 一只猫."}
+    ]
+  },
+  {
+    "title": "Listening 4 · Listen and answer the question",
+    "items": [
+      {"id": "exam-practice-16", "text": "我 妹妹 今天 生病 了，想 去 医院 看病。 / 她 想 去 哪儿？", "choices": ["学校", "商店", "医院"], "answer": "C", "topic": "health", "why": "她想去医院看病 means she wants to go to the hospital to see a doctor."},
+      {"id": "exam-practice-17", "text": "我 下午 三 点 有 汉语 课，四 点 下课。 / 你 几 点 上 汉语 课？", "choices": ["三 点", "四 点", "五 点"], "answer": "A", "topic": "study", "why": "The class starts at three. Four is when class ends."},
+      {"id": "exam-practice-18", "text": "我 爸爸 有 两 个 女儿，我 是 大 女儿。 / 你 爸爸 有 几 个 女儿？", "choices": ["一 个", "两 个", "三 个"], "answer": "B", "topic": "personal", "why": "两 个 女儿 means two daughters."},
+      {"id": "exam-practice-19", "text": "我 在 公司 工作。公司 后 边 有 一 个 饭店。 / 饭店 在 哪里？", "choices": ["学校 里", "公司 前 边", "公司 后 边"], "answer": "C", "topic": "surroundings", "why": "公司后边 means behind the company."},
+      {"id": "exam-practice-20", "text": "我 中午 喝 茶，晚上 喝 牛奶。 / 你 晚上 喝 什么？", "choices": ["牛奶", "水", "茶"], "answer": "A", "topic": "traditional-food", "why": "The question asks about the evening, when the speaker drinks milk."}
+    ]
+  },
+  {
+    "title": "Reading 1 · Match the sentence to a picture",
+    "pictures": true,
+    "choices": ["✈️", "🍎", "🩺", "🍵", "📺"],
+    "items": [
+      {"id": "exam-practice-21", "text": "我 姐姐 是 医生。", "answer": "C", "topic": "work", "why": "医生 means doctor."},
+      {"id": "exam-practice-22", "text": "我们 明天 坐 飞机 去 北京。", "answer": "A", "topic": "transport", "why": "坐飞机 means to travel by airplane."},
+      {"id": "exam-practice-23", "text": "杯子 里 有 茶。", "answer": "D", "topic": "traditional-food", "why": "There is 茶, tea, in the cup."},
+      {"id": "exam-practice-24", "text": "爸爸 晚上 在 家 看 电视。", "answer": "E", "topic": "leisure", "why": "看电视 means to watch television."},
+      {"id": "exam-practice-25", "text": "桌子 上 有 三 个 苹果。", "answer": "B", "topic": "objects", "why": "The objects on the table are 苹果, apples."}
+    ]
+  },
+  {
+    "title": "Reading 2 · Match the question with its reply",
+    "choices": ["我 喜欢 看 书。", "这 本 书 十 块 钱。", "今天 十 月 八 号。", "我 是 医生。", "我们 下午 两 点 下课。"],
+    "items": [
+      {"id": "exam-practice-26", "text": "你 做 什么 工作？", "answer": "D", "topic": "work", "why": "The question asks what job the person does. The reply says they are a doctor."},
+      {"id": "exam-practice-27", "text": "这 本 书 多少 钱？", "answer": "B", "topic": "shopping", "why": "多少钱 asks the price. This book costs ten yuan."},
+      {"id": "exam-practice-28", "text": "你们 下午 几 点 下课？", "answer": "E", "topic": "school-life", "why": "The question asks when class ends. The reply says 2 p.m."},
+      {"id": "exam-practice-29", "text": "今天 几 号？", "answer": "C", "topic": "events", "why": "几号 asks for the date. The reply gives October 8."},
+      {"id": "exam-practice-30", "text": "你 喜欢 做 什么？", "answer": "A", "topic": "leisure", "why": "The answer gives a favorite activity, reading."}
+    ]
+  },
+  {
+    "title": "Reading 3 · Choose the word for the blank",
+    "choices": ["正在", "谁", "没有", "两", "哪儿"],
+    "items": [
+      {"id": "exam-practice-31", "text": "这 是 ＿＿ 的 手机？", "answer": "B", "topic": "objects", "why": "谁的 means whose. The sentence asks who owns the phone."},
+      {"id": "exam-practice-32", "text": "你 的 学校 在 ＿＿？", "answer": "E", "topic": "school-life", "why": "哪儿 means where. The sentence asks where the school is."},
+      {"id": "exam-practice-33", "text": "他 现在 ＿＿ 给 妈妈 打电话 呢。", "answer": "A", "topic": "social", "why": "正在 and 呢 mark that the phone call is happening now."},
+      {"id": "exam-practice-34", "text": "我 买 了 ＿＿ 本 书。", "answer": "D", "topic": "shopping", "why": "两 goes before the classifier 本. 两本书 means two books."},
+      {"id": "exam-practice-35", "text": "我 ＿＿ 钱，不 能 买 水果。", "answer": "C", "topic": "shopping", "why": "没有钱 means having no money, which explains why the speaker cannot buy fruit."}
+    ]
+  },
+  {
+    "title": "Reading 4 · Read and answer the question",
+    "items": [
+      {"id": "exam-practice-36", "text": "明天 会 下雨。我 不 去 学校，在 家 看 书。 / 他 明天 在 哪儿 看 书？", "choices": ["学校", "家", "书店"], "answer": "B", "topic": "weather", "why": "The speaker says 在家看书, read at home."},
+      {"id": "exam-practice-37", "text": "我 生病 了，去 医院 看病。医生 说 要 多 休息。 / 医生 说 什么？", "choices": ["要 多 休息。", "要 去 上班。", "要 买 衣服。"], "answer": "A", "topic": "health", "why": "The doctor's advice is 要多休息, get more rest."},
+      {"id": "exam-practice-38", "text": "这个 商店 的 苹果 三 块 钱，面包 五 块 钱。 / 面包 多少 钱？", "choices": ["两 块", "三 块", "五 块"], "answer": "C", "topic": "shopping", "why": "Five yuan is the price of the bread. Three yuan is the price of the apples."},
+      {"id": "exam-practice-39", "text": "今天 是 星期日。下午 我 和 同学 去 电影院 看 电影。 / 谁 和 他 去 看 电影？", "choices": ["老师", "同学", "妈妈"], "answer": "B", "topic": "school-life", "why": "我和同学 tells you the speaker is going with a classmate."},
+      {"id": "exam-practice-40", "text": "我 哥哥 在 医院 工作。我 妈妈 在 大学 工作。 / 谁 在 大学 工作？", "choices": ["妈妈", "哥哥", "爸爸"], "answer": "A", "topic": "personal", "why": "The second sentence puts the mother at the university. The brother works at a hospital."}
+    ]
+  },
+  {
+    "title": "Everyday reading · Find the information",
+    "items": [
+      {"id": "everyday-reading-1", "text": "米饭：三 元 / 饺子：十 二 元 / 茶：五 元 / 饺子 多少 钱？", "choices": ["三 元", "十 二 元", "五 元"], "answer": "B", "topic": "traditional-food", "why": "The menu lists dumplings at twelve yuan."},
+      {"id": "everyday-reading-2", "text": "星期 一：上午 九 点 汉语 课。 / 星期 三：下午 两 点 写 汉字。 / 汉语 课 是 星期 几？", "choices": ["星期 一", "星期 三", "星期 五"], "answer": "A", "topic": "study", "why": "The timetable lists Chinese class on Monday morning."},
+      {"id": "everyday-reading-3", "text": "北京：上午 八 点 火车。 / 今天 晚上 没有 去 北京 的 火车。 / 去 北京 的 火车 几 点？", "choices": ["上午 八 点", "上午 九 点", "晚上 八 点"], "answer": "A", "topic": "transport", "why": "The service to Beijing is at eight in the morning."},
+      {"id": "everyday-reading-4", "text": "王 老师：我 今天 生病 了，不 能 来 上课。小 李 / 小 李 怎么 了？", "choices": ["小 李 去 上班 了。", "小 李 在 学校。", "小 李 生病 了。"], "answer": "C", "topic": "health", "why": "Xiao Li's message says they are ill and cannot come to class."},
+      {"id": "everyday-reading-5", "text": "李 老师 / 学校：北京 大学 / 电话：八 六 零 二 九 三 / 李 老师 的 电话 是 多少？", "choices": ["八 六 零 二 三 九", "八 六 零 二 九 三", "八 二 零 六 九 三"], "answer": "B", "topic": "personal", "why": "The contact card lists the phone number 860293."},
+      {"id": "everyday-reading-6", "text": "这 件 衣服：八 十 元 / 杯子：十 二 元 / 这 件 衣服 多少 钱？", "choices": ["八 十 元", "十 二 元", "十 八 元"], "answer": "A", "topic": "shopping", "why": "The first price label says the item of clothing is eighty yuan."},
+      {"id": "everyday-reading-7", "text": "书店 星期 一 上午 不 开。下午 两 点 开。 / 星期 一 几 点 可以 去 书店？", "choices": ["上午 十 点", "中午 十 二 点", "下午 三 点"], "answer": "C", "topic": "surroundings", "why": "The shop opens at two in the afternoon, so three is the only listed time when it is open."},
+      {"id": "everyday-reading-8", "text": "妈妈：我 下午 三 点 去 电影院，晚上 回 家 吃 饭。小 王 / 小 王 下午 去 哪里？", "choices": ["学校", "电影院", "饭店"], "answer": "B", "topic": "leisure", "why": "The message says Xiao Wang will go to the cinema at three."}
+    ]
+  }
+]

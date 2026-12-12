@@ -1,0 +1,96 @@
+# HSK 2 (A2) grammar, 2025 syllabus pp. 386-388. Same columns as grammar.txt:
+# stable ID | pattern | explanation | sentence | translation
+# Give new rows a unique ID. Keep the ID when editing a row.
+mian-suffix|前面 / 后面 / 里面 / 外面|面 works like 边 after a direction: 前面 and 前边 mean the same.|超市 在 学校 后面。|The supermarket is behind the school.
+left-right|往 + 左 / 右 + verb|往 points the way. 左边 and 右边 name a side.|往 右 走，药店 在 左边。|Go right, and the pharmacy is on the left.
+verb-aa|Verb + verb|Doubling a verb makes it brief or casual, like "have a look".|你 看看 这 本 书。|Have a look at this book.
+verb-a-yi-a|Verb + 一 + verb|Same as doubling the verb. The 一 in the middle is light.|我 想 一 想。|Let me think about it.
+verb-a-le-a|Verb + 了 + verb|A brief action that already happened.|他 看 了 看 我。|He glanced at me.
+verb-abab|Two-syllable verb doubled|ABAB: a two-syllable verb said twice, for a short, relaxed action.|我们 休息 休息 吧。|Let's take a little rest.
+maybe|可能 + verb|可能 says something may happen or may be true.|他 可能 不 来 了。|He may not come after all.
+split-bangmang|帮 + person + 个 + 忙|帮忙 splits around who you help. Don't put an object after 帮忙.|你 能 帮 我 一 个 忙 吗？|Can you do me a favor?
+split-youyong|游泳 with a duration inside|游 and 泳 can split around a length of time.|我 游 了 一 个 小时 的 泳。|I swam for an hour.
+why-because|为什么 …？ 因为 …|Ask with 为什么. Answer with 因为.|“你 为什么 不 去？”“因为 我 很 累。”|"Why aren't you going?" "Because I'm tired."
+self|自己|自己 means oneself. It can follow a person: 我自己.|你 自己 去 吧。|Go by yourself.
+zheme-adj|这么 / 那么 + adjective|So (this or that much). 这么 is near the speaker, 那么 is farther away.|你 的 房间 这么 大！|Your room is so big!
+zheyang-verb|这样 / 那样 + verb|In this or that way.|你 别 那样 做。|Don't do it that way.
+every|每 + measure word + noun + 都|每 usually takes a measure word, and 都 often follows.|我们 每 个 人 都 有 一 本 书。|Every one of us has a book.
+adj-aa|Adjective doubled + 地 + verb|Doubling a one-syllable adjective softens it. 地 links it to the verb.|慢慢 地 走！|Walk slowly!
+adj-aabb|AABB adjective + 地|A two-syllable adjective doubled AABB makes a lively description.|孩子 们 高高兴兴 地 去 上学 了。|The children went to school happily.
+wan|Number + 万|万 is ten thousand. Use 两 before it: 两万.|他 有 两 万 块 钱。|He has twenty thousand yuan.
+haoduo|好多 + noun|好多 means a lot of. It is spoken.|超市 里 有 好 多 人。|There are lots of people in the supermarket.
+number-duo|Number + 多 + measure word|Number + 多 means more than that number: 二十多个, twenty-something.|我们 班 有 二 十 多 个 学生。|Our class has twenty-odd students.
+measure-duo|Number + measure word + 多 + noun|With a single digit, 多 comes after the measure word: 一个多小时, over an hour.|我 等 了 一 个 多 小时。|I waited for over an hour.
+classify-tiao|Number + 条 + noun|条 counts long, thin things: roads, trousers, fish.|我 买 了 两 条 鱼。|I bought two fish.
+classify-wei|Number + 位 + person|位 is the polite measure word for people.|这 位 老师 是 我 的 朋友。|This teacher is my friend.
+classify-jian|Number + 间 + room|间 counts rooms.|我 家 有 三 间 房间。|My home has three rooms.
+classify-ming|Number + 名 + person|名 counts people formally, as in numbers of students.|这个 医院 有 一 百 名 医生。|This hospital has a hundred doctors.
+classify-bao|Number + 包 + thing|包 is a bag used as a measure: a pack of something.|我 买 了 一 包 茶。|I bought a pack of tea.
+count-ci|Verb + number + 次|次 counts how many times an action happens.|这个 电影 我 看 了 两 次。|I've seen this movie twice.
+duo-exclaim|多 + adjective + 啊|多 before an adjective can also mean "how ...!".|这些 花2 多 漂亮 啊！|How pretty these flowers are!
+hao-very|好 + adjective + 啊|好 before an adjective can mean very. It is spoken.|今天 好 冷 啊！|It's so cold today!
+most|最 + adjective or verb|最 makes the strongest: most, best.|这 是 我 最 喜欢 的 电影。|This is my favorite movie.
+together|跟 + person + 一起 + verb|跟 names who you do it with. 一起 goes before the verb.|我 跟 朋友 一起 去 旅游。|I'm traveling with a friend.
+still-not|还 + 没 + verb + 呢|Hasn't happened yet. 呢 is common at the end.|他 还 没 来 呢。|He hasn't come yet.
+already|已经 + verb + 了|Something has already happened.|电影 已经 开始 了。|The movie has already started.
+sometimes|有时候 …，有时候 …|Sometimes one thing, sometimes another. 有时 is shorter.|我 有 时候 走路 去 学校，有 时候 坐 公交车。|Sometimes I walk to school, sometimes I take the bus.
+about-to|快 / 快要 / 就要 + verb + 了|Something will happen soon. 了 goes at the end.|火车 快 到 了。|The train is about to arrive.
+jiuyao|Time + 就要 + verb + 了|就要 can follow a time word. 快要 can't.|我 下 个 月 就 要 去 中国 了。|I'm going to China next month.
+zheng-in-progress|正 + verb + 呢|正 says the action is going on at that moment.|我 正 吃 饭 呢。|I'm eating right now.
+often|经常 + verb|经常 means often.|我 经常 跟 他 一起 吃 饭。|I often eat with him.
+dont|别 + verb|别 tells someone not to do something. It is shorter than 不要.|明天 有 考试，别 忘 了！|There's an exam tomorrow, don't forget!
+zai-then|Verb … 再 + verb|再 can mean "then, after that": do one thing first.|吃 了 饭 再 走 吧。|Eat first, then go.
+jiu-as-soon|Verb + 了 … 就 + verb|就 says the second action comes right after the first.|我 下 了 课 就 回 家。|I go home right after class.
+jiu-exactly|就 + 是|就是 points to exactly that one.|那 就 是 我 的 学校。|That is my school, right there.
+dou-already|都 + time + 了|都 … 了 means already, often a little surprised.|都 十 二 点 了，快 睡觉 吧。|It's already twelve, go to bed.
+haishi-better|还是 + verb + 吧|还是 … 吧 suggests the better choice.|外面 下雨，我们 还是 打车 吧。|It's raining, we'd better take a taxi.
+cong-dao|从 + time / place + 到 + time / place|From one time or place to another.|我 从 九 点 到 十 二 点 上课。|I have class from nine to twelve.
+wang-direction|往 + direction + verb|往 points the way. 就 says that's where it is.|往 前 走 就 是 车站。|Go straight ahead and you'll find the station.
+cong-route|从 + place + verb|从 can also mark the way you go, through a place.|从 这个 门 进去。|Go in through this door.
+gei-for|给 + person + verb|给 before a verb can mean for someone.|妈妈 给 我 做 了 早饭。|Mom made breakfast for me.
+bi-adj|A 比 B + adjective|Compare two things. Don't put 很 before the adjective.|今天 比 昨天 冷。|Today is colder than yesterday.
+bi-amount|A 比 B + adjective + amount|Say how much more after the adjective.|我 比 他 大 两 岁。|I'm two years older than him.
+bi-a-bit|A 比 B + adjective + 一点儿|一点儿 after the adjective means a little more.|这 条 裤子 比 那 条 贵 一点儿。|These trousers are a little more expensive than those.
+not-as|A 没有 B (那么) + adjective|A is not as ... as B.|我 没有 我 哥哥 那么 高。|I'm not as tall as my older brother.
+bi-de|A + verb + 得 + 比 B + adjective|Compare how two people do something.|他 跑 得 比 我 快。|He runs faster than me.
+gen-with|跟 + person + verb|跟 means with or to.|我 想 跟 你 说 一 件 事情。|I'd like to tell you something.
+gen-and|A 跟 B|跟 can also join two nouns, like 和.|我 跟 我 妹妹 都 喜欢 唱 歌。|My younger sister and I both like singing.
+because-so|因为 …，所以 …|Reason first, then the result.|因为 下雨，所以 我们 没 去。|Because it rained, we didn't go.
+although-but|虽然 …，但是 …|Although ..., (but) .... Chinese uses both words.|虽然 他 是 外国 人，但是 他 的 汉语 很 好。|Although he's a foreigner, his Chinese is very good.
+na-then|那 + suggestion|At the start of a reply, 那 means "in that case".|“我 今天 很 忙。”“那 我们 明天 去 吧。”|"I'm busy today." "Then let's go tomorrow."
+haishi-or|A 还是 B？|还是 asks the other person to choose.|你 喝 茶 还是 喝 咖啡？|Will you have tea or coffee?
+shi-haishi|(是) A，还是 B？|A choice between two whole actions.|你 是 坐 地铁 去，还是 打车 去？|Are you going by subway or by taxi?
+de-manner|Verb + 得 + description|得 links a verb to how well or how it is done.|他 汉语 说 得 很 好。|He speaks Chinese very well.
+de-object|Verb + object + verb + 得 + description|With an object, say the verb again before 得.|她 唱 歌 唱 得 很 好听。|She sings beautifully.
+guo-experience|Verb + 过|过 says you have done it at some time.|我 吃 过2 饺子。|I have eaten dumplings before.
+guo-negative|没 + verb + 过|Never have. Use 没, not 不.|我 没 去 过2 北京。|I've never been to Beijing.
+zhe-state|Verb + 着|着 says a state continues: open, sitting, written.|他 在 门口 站 着。|He is standing at the door.
+zhe-placement|Place + verb + 着 + thing|Says what is in a place, and how it is there.|椅子 上 坐 着 一 个 人。|There's someone sitting on the chair.
+zhe-while|Verb + 着 + verb|The first action goes on while the second happens.|他 笑 着 说：“谢谢！”|He said "Thank you!" with a smile.
+ba-confirm|Statement + 吧？|吧 can ask for agreement: "..., right?".|你 是 王 老师 吧？|You're Teacher Wang, right?
+shi-de|是 + time / place / way + verb + 的|是 … 的 focuses on when, where or how something past happened.|我 是 坐 飞机 来 的。|I came by plane.
+shi-de-when|是 + 什么时候 + verb + 的？|Ask when a past event happened.|你 是 什么 时候 来 的？|When did you come?
+shi-de-where|是 + 在 + place + verb + 的|Focus on where it happened.|我 是 在 北京 学 的 汉语。|It was in Beijing that I learned Chinese.
+a-feeling|Sentence + 啊|啊 at the end adds feeling or friendliness.|这儿 的 菜 真 好吃 啊！|The food here is really good!
+result-dong|Verb + 懂|The result of the action: understood.|我 听 懂 了。|I understood (what I heard).
+result-cuo|Verb + 错|The result of the action: wrong.|我 写 错 了 一 个 字。|I wrote a character wrong.
+result-hao|Verb + 好|The result of the action: done and ready.|饭 做 好 了。|The meal is ready.
+result-hui|Verb + 会|The result of learning: you can now do it.|我 学 会 了 游泳。|I've learned to swim.
+result-wan|Verb + 完|The result of the action: finished.|我 看 完 了 这 本 书。|I've finished reading this book.
+de-noun|Adjective / owner + 的 (no noun)|Leave out a noun both people know: 大的, the big one.|这 件 太 小 了，我 要 大 的。|This one is too small, I want a big one.
+pivot|请 / 叫 / 让 + person + verb|The person in the middle does the second action.|老师 让 我们 写 汉字。|The teacher has us write characters.
+pivot-invite|请 + person + verb|请 can mean to treat someone.|我 请 你 吃 饭。|I'll treat you to a meal.
+shenmede|… 什么的|什么的 at the end of a list means "and so on".|我 买 了 苹果、面包 什么 的。|I bought apples, bread and so on.
+object-first|Object first, then verb|The thing acted on can start the sentence.|饭 吃 完 了。|The food is all eaten.
+clause-modifier|Subject + verb + 的 + noun|A whole clause can describe a noun.|我 昨天 买 的 书 很 有意思。|The book I bought yesterday is very interesting.
+direction-simple|Verb + 来 / 去|来 means toward the speaker, 去 away from them.|他 拿 来 了 一 本 书。|He brought a book over.
+direction-in-out|Verb + 进 / 出 / 上 / 下 / 回 / 过|These words after a verb say which way it goes.|他 走 进 教室。|He walks into the classroom.
+direction-sit|坐 + 下|下 after a verb: down.|请 坐 下。|Please sit down.
+direction-compound|Verb + 出来 / 进来 / 回去 …|Two direction words: which way, and toward or away from the speaker.|老师 走 进来 了。|The teacher walked in.
+direction-qilai|Verb + 起来|起来 after a verb: up.|请 站 起来。|Please stand up.
+topic-comment|Person + part + adjective|A person, then a part of them, then a description.|我 爷爷 身体 很 好。|My grandpa is in good health.
+you-reach|A 有 B (这么) + adjective|A has reached B's size or level.|我 弟弟 有 我 这么 高 了。|My younger brother is as tall as me now.
+shi-feature|A 是 + description|是 can give a feature: the weather, a color.|今天 是 晴 天。|Today is a sunny day.
+yi-jiu|一 … 就 …|As soon as the first thing happens, the second follows.|我 一 到 家 就 给 你 打电话。|I'll call you as soon as I get home.
+give-to|Verb + 给 + person + thing|送给, 告诉: give or tell a person something.|我 送 给 他 一 本 书。|I gave him a book.
+floor-number|Number + 楼|A number before a measure or place word can give an order: 三楼, the third floor.|我 的 教室 在 五 楼。|My classroom is on the fifth floor.

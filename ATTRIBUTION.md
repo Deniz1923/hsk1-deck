@@ -1,0 +1,6 @@
+# Sources
+
+- Vocabulary, recognition characters, grammar scope, and communicative tasks come from the 2025 HSK syllabus. The Level 1 lists and outlines are on printed pages 2–5, 56–57, 77–84, 353–354, and 383–385; the Level 2 vocabulary, characters, and grammar are on printed pages 84–88, 355–356, and 386–388. [Official HSK syllabus](https://hsk.cn-bj.ufileos.com/3.0/%E6%96%B0%E7%89%88HSK%E8%80%83%E8%AF%95%E5%A4%A7%E7%BA%B21219.pdf)
+- Audio: synthetic speech made locally with [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) (model `Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice`, built-in voices Serena and Uncle_Fu). The model and its code are under the Apache License 2.0, which puts no conditions on the audio it produces.
+- Sentences, translations, lessons, and practice questions were written for this deck. The HSK 1 set follows the formats of the published Level 1 sample. [HSK sample format](https://learn-chinese.online/mod/page/view.php?id=1836&lang=en#) The HSK 2 set follows the listening and reading parts of the official 2025 Level 2 sample. [Official sample papers](https://hsk.cn-bj.ufileos.com/3.0/HSK3.0-%E6%A0%B7%E9%A2%98-12.18.zip)
+- Picture choices in the practice sets are Unicode emoji, shown in your device's emoji font.
